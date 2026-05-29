@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@types/yargs": "^17.0.32",
-    "ws": "^8.16.0",
+    "ws": "^8.20.1",
     "yargs": "^17.7.2"
   },
   "main": "dist/index.js",
